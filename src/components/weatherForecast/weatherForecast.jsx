@@ -1,4 +1,4 @@
-import './weatherForecast.css'
+import './WeatherForecast.css'
 
 export default function weatherForecast({ day, img, imgAlt, conditions, time }) {
   return (

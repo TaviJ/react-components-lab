@@ -1,6 +1,6 @@
-import weatherForecast from './components/weatherForecast/weatherForecast'
+import WeatherForecast from './components/WeatherForecast/WeatherForecast'
 
-const weatherForecasts = [
+const WeatherForecasts = [
   {
     day: 'Mon',
     img: 'https://pages.git.generalassemb.ly/modular-curriculum-all-courses/react-components-lab/assets/day.svg',
@@ -43,10 +43,9 @@ export default function App() {
     <>
       <h1>Local Weather</h1>
 
-      
       <section>
         {weatherForecasts.map((forecast) => (
-          <weatherForecast
+          <WeatherForecast
             key={forecast.day}
             day={forecast.day} 
             img={forecast.img}
